@@ -45,6 +45,11 @@
             <div class="success-msg">
                 <p>Your complaint has been submitted successfully.</p>
                 <p>Save your tracking code: <strong><%= escapeHtml(trackingCode.trim()) %></strong></p>
+                <p>
+                    <a href="<%= request.getContextPath() %>/track?code=<%= escapeHtml(trackingCode.trim()) %>">
+                        Track this complaint
+                    </a>
+                </p>
             </div>
         <% } %>
 
